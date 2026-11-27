@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/raw/*.csv
+models/*.joblib
+deployment/deployment_info.json
+.venv/
